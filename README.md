@@ -1,8 +1,12 @@
 # Library-management
 The Library Management System project is developed as part of an Agile practical assignment to understand teamwork, collaboration, project management, and version control using GitHub.
+
+
 samir Shinde
 Rohit Rasal
 Bhushan pawar
+
+
 Branching Strategy
 The project follows a Git branching strategy to maintain code quality and support teamwork.
 
